@@ -4,7 +4,9 @@
 
 ### 容器生命周期管理
 docker [run|start|stop|restart|kill|rm|pause|unpause]
+
 eg:
+
 214a 容器名称
 ```
 $ sudo docker run -i -t -v /your_code_directory:/var/www/html richarvey/nginx-php-fpm 交互式运行容器
@@ -17,6 +19,7 @@ $ sudo docker rm 214a 删除停止的容器
 ```
 ### 容器操作运维
 docker [ps|inspect|top|attach|events|logs|wait|export|port]
+
 eg:
 ```
 $ sudo docker ps -al
@@ -29,6 +32,7 @@ $ sudo docker logs -tf --tail
 docker [commit|cp|diff]
 ### 镜像仓库
 docker [login|pull|push|search]
+
 eg:
 ```
 $ sudo docker login
@@ -37,6 +41,7 @@ $ sudo docker pull ubuntu
 ```
 ### 本地镜像管理 
 docker [images|rmi|tag|build|history|save|import]
+
 eg:
 ```
 $ sudo docker images
