@@ -6,7 +6,7 @@
 
 有需要还可以准备start.sh
 
-参照项目
+可参照项目
 [https://github.com/znddzxx112/docker-centos-nginx-php](https://github.com/znddzxx112/docker-centos-nginx-php)
 
 ### 编辑Dockerfile
@@ -53,7 +53,7 @@ RUN chmod +x /etc/rc.d/rc.local
 ```
 ### 生成镜像
 ```
-$ sudo docker  build -t centos7-nginx-php-from-file .
+$ sudo docker  build -t docker-centos-nginx-php .
 ```
 ### 交互式方式运行容器
 ```
