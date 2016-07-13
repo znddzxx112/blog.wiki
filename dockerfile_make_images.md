@@ -1,6 +1,9 @@
 准备nginx.repo
+
 准备nginx配置文件default.conf
+
 准备rc.local，用来执行启动命令
+
 有需要还可以准备start.sh
 
 ### 编辑Dockerfile
