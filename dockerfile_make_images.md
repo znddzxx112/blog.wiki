@@ -6,6 +6,9 @@
 
 有需要还可以准备start.sh
 
+参照项目
+[https://github.com/znddzxx112/docker-centos-nginx-php](https://github.com/znddzxx112/docker-centos-nginx-php)
+
 ### 编辑Dockerfile
 ```
 $ vi Dockerfile
